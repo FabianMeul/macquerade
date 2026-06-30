@@ -1,0 +1,50 @@
+{
+  "mode": {
+    "preserve": "Original (MAC de hardware)",
+    "random": "Aleatoria en cada conexión",
+    "custom": "MAC personalizada fija"
+  },
+  "modeIcon": {
+    "preserve": "Original (MAC de hardware)",
+    "random": "Aleatoria en cada conexión",
+    "customWith": "MAC personalizada ({{mac}})",
+    "custom": "MAC personalizada"
+  },
+  "row": {
+    "connected": "Conectado",
+    "currentMac": "MAC actual: {{mac}}",
+    "macBehavior": "Comportamiento MAC",
+    "customMacLabel": "Dirección MAC personalizada",
+    "macFormatHint": "Formato: AA:BB:CC:DD:EE:FF",
+    "generate": "Generar MAC aleatoria",
+    "invalidFormat": "El formato debe ser AA:BB:CC:DD:EE:FF",
+    "apply": "Aplicar",
+    "applying": "Aplicando…"
+  },
+  "wifiOff": "El Wi-Fi está apagado — esta configuración se aplicará la próxima vez que te conectes.",
+  "list": {
+    "loadError": "No se pudieron cargar las redes Wi-Fi guardadas.",
+    "retry": "Reintentar",
+    "empty": "No se encontraron redes Wi-Fi guardadas. Conéctate primero a una red.",
+    "refresh": "Actualizar",
+    "refreshList": "Actualizar lista"
+  },
+  "reset": {
+    "button": "Restablecer plugin",
+    "title": "¿Restablecer MACquerade?",
+    "description": "Esto revierte cada red Wi-Fi guardada a su MAC de hardware original y borra toda la configuración por SSID almacenada por este plugin. Esta acción no se puede deshacer.",
+    "confirm": "Restablecer todo",
+    "cancel": "Cancelar",
+    "failed": "Error al restablecer.",
+    "doneSome": "Restablecimiento completado — {{reverted}} revertidos, {{failed}} no pudieron revertirse (ver registros).",
+    "done": "Restablecimiento completado — {{reverted}} red(es) restaurada(s) a la MAC de hardware."
+  },
+  "error": {
+    "invalid_mode": "Modo MAC no válido.",
+    "invalid_mac": "Se requiere una dirección MAC válida para el modo personalizado.",
+    "apply_failed": "No se pudo aplicar la configuración."
+  },
+  "warning": {
+    "reconnect_failed": "Configuración guardada, pero no se pudo reconectar la red activa. Se aplicará la próxima vez que te conectes."
+  }
+}

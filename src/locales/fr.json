@@ -1,0 +1,50 @@
+{
+  "mode": {
+    "preserve": "Originale (MAC matériel)",
+    "random": "Aléatoire à chaque connexion",
+    "custom": "MAC personnalisée fixe"
+  },
+  "modeIcon": {
+    "preserve": "Originale (MAC matériel)",
+    "random": "Aléatoire à chaque connexion",
+    "customWith": "MAC personnalisée ({{mac}})",
+    "custom": "MAC personnalisée"
+  },
+  "row": {
+    "connected": "Connecté",
+    "currentMac": "MAC actuelle : {{mac}}",
+    "macBehavior": "Comportement MAC",
+    "customMacLabel": "Adresse MAC personnalisée",
+    "macFormatHint": "Format : AA:BB:CC:DD:EE:FF",
+    "generate": "Générer une MAC aléatoire",
+    "invalidFormat": "Le format doit être AA:BB:CC:DD:EE:FF",
+    "apply": "Appliquer",
+    "applying": "Application…"
+  },
+  "wifiOff": "Le Wi-Fi est désactivé — ces paramètres s'appliquent à la prochaine connexion.",
+  "list": {
+    "loadError": "Impossible de charger les réseaux Wi-Fi enregistrés.",
+    "retry": "Réessayer",
+    "empty": "Aucun réseau Wi-Fi enregistré. Connectez-vous d'abord à un réseau.",
+    "refresh": "Actualiser",
+    "refreshList": "Actualiser la liste"
+  },
+  "reset": {
+    "button": "Réinitialiser le plugin",
+    "title": "Réinitialiser MACquerade ?",
+    "description": "Cela rétablit l'adresse MAC matérielle d'origine pour tous les réseaux Wi-Fi enregistrés et efface tous les paramètres par SSID de ce plugin. Cette action est irréversible.",
+    "confirm": "Tout réinitialiser",
+    "cancel": "Annuler",
+    "failed": "Échec de la réinitialisation.",
+    "doneSome": "Réinitialisation terminée — {{reverted}} rétablis, {{failed}} n'ont pas pu être rétablis (voir les journaux).",
+    "done": "Réinitialisation terminée — {{reverted}} réseau(x) restauré(s) avec la MAC matérielle."
+  },
+  "error": {
+    "invalid_mode": "Mode MAC invalide.",
+    "invalid_mac": "Une adresse MAC valide est requise pour le mode personnalisé.",
+    "apply_failed": "Échec de l'application du paramètre."
+  },
+  "warning": {
+    "reconnect_failed": "Paramètre enregistré, mais la reconnexion au réseau actif a échoué. Il s'appliquera à la prochaine connexion."
+  }
+}

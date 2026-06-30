@@ -1,0 +1,50 @@
+{
+  "mode": {
+    "preserve": "Original (hardware MAC)",
+    "random": "Random every connection",
+    "custom": "Fixed custom MAC"
+  },
+  "modeIcon": {
+    "preserve": "Original (hardware MAC)",
+    "random": "Random every connection",
+    "customWith": "Custom MAC ({{mac}})",
+    "custom": "Custom MAC"
+  },
+  "row": {
+    "connected": "Connected",
+    "currentMac": "Current MAC: {{mac}}",
+    "macBehavior": "MAC behavior",
+    "customMacLabel": "Custom MAC address",
+    "macFormatHint": "Format: AA:BB:CC:DD:EE:FF",
+    "generate": "Generate random MAC",
+    "invalidFormat": "Format must be like AA:BB:CC:DD:EE:FF",
+    "apply": "Apply",
+    "applying": "Applying…"
+  },
+  "wifiOff": "Wi-Fi is off — these settings still apply the next time you connect.",
+  "list": {
+    "loadError": "Failed to load saved Wi-Fi networks.",
+    "retry": "Retry",
+    "empty": "No saved Wi-Fi networks found yet. Connect to a network first.",
+    "refresh": "Refresh",
+    "refreshList": "Refresh list"
+  },
+  "reset": {
+    "button": "Reset plugin",
+    "title": "Reset MACquerade?",
+    "description": "This reverts every saved Wi-Fi network back to its original hardware MAC and clears all per-SSID settings stored by this plugin. This cannot be undone.",
+    "confirm": "Reset everything",
+    "cancel": "Cancel",
+    "failed": "Reset failed.",
+    "doneSome": "Reset done — {{reverted}} reverted, {{failed}} could not be reverted (check logs).",
+    "done": "Reset done — {{reverted}} network(s) restored to the hardware MAC."
+  },
+  "error": {
+    "invalid_mode": "Invalid MAC mode.",
+    "invalid_mac": "A valid MAC address is required for custom mode.",
+    "apply_failed": "Failed to apply setting."
+  },
+  "warning": {
+    "reconnect_failed": "Setting saved, but reconnecting the active network failed. It will apply next time you connect."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "mode": {
+    "preserve": "Origineel (hardware MAC)",
+    "random": "Willekeurig bij elke verbinding",
+    "custom": "Vaste aangepaste MAC"
+  },
+  "modeIcon": {
+    "preserve": "Origineel (hardware MAC)",
+    "random": "Willekeurig bij elke verbinding",
+    "customWith": "Aangepaste MAC ({{mac}})",
+    "custom": "Aangepaste MAC"
+  },
+  "row": {
+    "connected": "Verbonden",
+    "currentMac": "Huidig MAC: {{mac}}",
+    "macBehavior": "MAC-gedrag",
+    "customMacLabel": "Aangepast MAC-adres",
+    "macFormatHint": "Formaat: AA:BB:CC:DD:EE:FF",
+    "generate": "Willekeurige MAC genereren",
+    "invalidFormat": "Formaat moet zijn: AA:BB:CC:DD:EE:FF",
+    "apply": "Toepassen",
+    "applying": "Toepassen…"
+  },
+  "wifiOff": "Wi-Fi is uitgeschakeld — deze instellingen gelden bij de volgende verbinding.",
+  "list": {
+    "loadError": "Opgeslagen Wi-Fi-netwerken konden niet worden geladen.",
+    "retry": "Opnieuw proberen",
+    "empty": "Nog geen opgeslagen Wi-Fi-netwerken gevonden. Maak eerst verbinding met een netwerk.",
+    "refresh": "Vernieuwen",
+    "refreshList": "Lijst vernieuwen"
+  },
+  "reset": {
+    "button": "Plugin resetten",
+    "title": "MACquerade resetten?",
+    "description": "Dit herstelt het originele hardware MAC-adres voor alle opgeslagen Wi-Fi-netwerken en verwijdert alle per-SSID-instellingen van deze plugin. Dit kan niet ongedaan worden gemaakt.",
+    "confirm": "Alles resetten",
+    "cancel": "Annuleren",
+    "failed": "Resetten mislukt.",
+    "doneSome": "Resetten voltooid — {{reverted}} hersteld, {{failed}} konden niet worden hersteld (zie logboeken).",
+    "done": "Resetten voltooid — {{reverted}} netwerk(en) hersteld naar hardware MAC."
+  },
+  "error": {
+    "invalid_mode": "Ongeldige MAC-modus.",
+    "invalid_mac": "Een geldig MAC-adres is vereist voor de aangepaste modus.",
+    "apply_failed": "Instelling kon niet worden toegepast."
+  },
+  "warning": {
+    "reconnect_failed": "Instelling opgeslagen, maar opnieuw verbinden met het actieve netwerk is mislukt. Het wordt toegepast bij de volgende verbinding."
+  }
+}

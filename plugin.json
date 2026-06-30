@@ -1,0 +1,17 @@
+{
+  "name": "MACquerade",
+  "author": "you",
+  "api_version": 1,
+  "flags": [
+    "root"
+  ],
+  "publish": {
+    "tags": [
+      "network",
+      "privacy",
+      "wifi"
+    ],
+    "description": "MACquerade: set per-SSID MAC address behavior (preserve, random-per-connect, or fixed custom) using NetworkManager. Useful for privacy and for dodging MAC-keyed public Wi-Fi data caps.",
+    "image": ""
+  }
+}

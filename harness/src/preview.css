@@ -1,0 +1,153 @@
+/*
+  Approximation only. @decky/ui resolves its actual class names by
+  introspecting Steam's own webpack runtime at runtime inside the Steam
+  client (see node_modules/@decky/ui/dist/class-mapper.js — it scans
+  Steam's loaded modules for matching string-valued objects). That
+  runtime doesn't exist here, so @decky/ui's class lookups return
+  undefined and components render with no styling at all.
+
+  This stylesheet is a hand-built approximation of the QAM (Quick Access
+  Menu) dark theme to make the harness readable — it is NOT what your
+  plugin will actually look like on a real Deck. Layout, spacing, and
+  exact visual treatment will differ. Use this for verifying component
+  logic, state transitions, and rough structure only.
+*/
+
+:root {
+  color-scheme: dark;
+  --bg: #0e1415;
+  --panel-bg: #16211f;
+  --panel-border: #2a3a38;
+  --text: #cfcfcf;
+  --text-dim: #8b9b99;
+  --accent: #1a9fff;
+  --danger: #ff6b6b;
+  --warning: #ffd166;
+  font-family: "Motiva Sans", "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.preview-banner {
+  background: #3a2a00;
+  color: var(--warning);
+  font-size: 13px;
+  padding: 8px 16px;
+  border-bottom: 1px solid #5a4500;
+}
+
+.qam-frame {
+  width: 360px;
+  max-width: 100%;
+  margin: 24px auto;
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+/* Loose approximations of @decky/ui's real component classes, applied via
+   our own wrapper rather than the library's runtime class resolution. */
+.mock-panel-section {
+  border-bottom: 1px solid var(--panel-border);
+  padding: 10px 4px;
+  margin-bottom: 6px;
+}
+.mock-panel-section:last-child {
+  border-bottom: none;
+}
+.mock-panel-title {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-dim);
+  margin-bottom: 8px;
+}
+.mock-panel-row {
+  margin-bottom: 8px;
+}
+
+button {
+  background: #2a3a38;
+  color: var(--text);
+  border: 1px solid var(--panel-border);
+  border-radius: 4px;
+  padding: 8px 12px;
+  width: 100%;
+  font-size: 14px;
+  cursor: pointer;
+}
+button:hover:not(:disabled) {
+  background: #344844;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+select,
+input[type="text"] {
+  background: #0e1415;
+  color: var(--text);
+  border: 1px solid var(--panel-border);
+  border-radius: 4px;
+  padding: 6px 8px;
+  width: 100%;
+  font-size: 14px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  color: var(--text-dim);
+  margin-bottom: 4px;
+}
+
+/* Mock modal (showModal / ConfirmModal shim — harness only) */
+.mock-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+.mock-modal {
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: 8px;
+  padding: 20px;
+  width: 320px;
+  max-width: 90vw;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+.mock-modal-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.mock-modal-desc {
+  font-size: 14px;
+  color: var(--text-dim);
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+.mock-modal-buttons {
+  display: flex;
+  gap: 8px;
+}
+.mock-modal-destructive {
+  background: #5a1f1f;
+}
+.mock-modal-destructive:hover:not(:disabled) {
+  background: #743030;
+}
