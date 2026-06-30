@@ -10,6 +10,14 @@ you choose one of three modes:
 - **Fixed custom** — always use a specific MAC you set (with a "generate
   random" helper button to seed the value).
 
+<p align="center">
+  <img src="docs/screenshot-wifi-list.png" alt="MACquerade per-SSID MAC mode editor" width="420">
+</p>
+
+> Captured from the dev [harness](./harness) (see below), not a real Steam
+> Deck — `@decky/ui` only resolves its actual QAM styling inside the Steam
+> client itself, so colors/spacing will look more polished on-device.
+
 ## Why this works the way it does
 
 Every saved Wi-Fi network on SteamOS already has its own NetworkManager
@@ -44,12 +52,12 @@ macquerade/
 
 Exposes these methods to the frontend via Decky's RPC bridge:
 
-| Method | Purpose |
-|---|---|
-| `list_ssids()` | Lists saved Wi-Fi profiles with their current mode/MAC/active state |
+| Method                                | Purpose                                                                                            |
+| ------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| `list_ssids()`                        | Lists saved Wi-Fi profiles with their current mode/MAC/active state                                |
 | `set_ssid_mode(uuid, mode, mac=None)` | Applies `preserve`/`random`/`custom` to a profile; bounces the connection if it's currently active |
-| `generate_mac()` | Returns a random, locally-administered, unicast MAC for the UI's "generate" button |
-| `get_current_hw_mac(uuid)` | Reads back the configured `cloned-mac-address` for a profile |
+| `generate_mac()`                      | Returns a random, locally-administered, unicast MAC for the UI's "generate" button                 |
+| `get_current_hw_mac(uuid)`            | Reads back the configured `cloned-mac-address` for a profile                                       |
 
 Settings (which mode + custom MAC you picked per SSID) persist to
 `ssid_settings.json` under Decky's plugin settings directory, keyed by
@@ -69,7 +77,7 @@ npm run build       # runs rollup (via @decky/rollup), outputs dist/index.js
 This uses `@decky/rollup`'s `deckyPlugin()` wrapper — the same build tooling
 as the official `decky-plugin-template` — rather than a hand-assembled Rollup
 config, so dependency versions and bundling behavior track upstream. React
-and React DOM are intentionally *not* listed as direct dependencies: Decky
+and React DOM are intentionally _not_ listed as direct dependencies: Decky
 Loader injects them into the plugin's runtime from Steam's own UI process,
 so they're externalized at build time and only needed as type-checking aids
 (`react-router` is included as a dev dependency purely so `@decky/api`'s
